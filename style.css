@@ -908,6 +908,12 @@ table {
     padding: var(--gap-xl);
 }
 
+@media (max-width: 767px) {
+     .specs__table-wrapper {
+        padding: 0px;
+    }
+}
+
 .specs__table {
     width: 100%;
 }
@@ -1549,7 +1555,7 @@ table {
 /* Маленькие мобилки */
 @media (max-width: 480px) {
     .header__logo-text {
-        font-size: 1.25rem;
+        font-size: 14px;
         letter-spacing: 2px;
     }
     
@@ -1609,7 +1615,7 @@ table {
     .specs__table th,
     .specs__table td {
         padding: var(--gap-sm);
-        font-size: 0.8rem;
+        font-size: 0.6rem;
     }
     
     .reviews__stats {
