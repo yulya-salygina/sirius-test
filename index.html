@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AEROLUXE — Премиальные чемоданы</title>
+    
+    <!-- Normalize CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&family=Space+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Основные стили -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============================================
+         ШАПКА САЙТА
+         ============================================ -->
+    <header class="header">
+        <div class="header__container">
+            <!-- Логотип -->
+            <a href="/" class="header__logo">
+                <i class="fas fa-crown header__logo-icon"></i>
+                <span class="header__logo-text">AEROLUXE</span>
+            </a>
+            
+            <!-- Навигация (десктоп) -->
+            <nav class="header__nav">
+                <ul class="header__menu">
+                    <li class="header__item">
+                        <a href="#" class="header__link">Luggage</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="#" class="header__link">Bags</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="#" class="header__link">Accessories</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="#" class="header__link">Collections</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="#" class="header__link">About</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <!-- Иконки действий -->
+            <div class="header__actions">
+                <button class="header__icon" aria-label="Поиск" type="button">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="header__icon" aria-label="Избранное" type="button">
+                    <i class="far fa-heart"></i>
+                </button>
+                <button class="header__icon" aria-label="Профиль" type="button">
+                    <i class="far fa-user"></i>
+                </button>
+                <button class="header__icon header__icon--cart" aria-label="Корзина" type="button">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="header__cart-count">2</span>
+                </button>
+            </div>
+            
+            <!-- Бургер (мобилка) -->
+            <button class="header__burger" aria-label="Открыть меню" type="button">
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+            </button>
+        </div>
+        
+        <!-- Мобильное меню -->
+        <div class="header__mobile-menu">
+            <ul class="header__mobile-list">
+                <li><a href="#" class="header__mobile-link">Luggage</a></li>
+                <li><a href="#" class="header__mobile-link">Bags</a></li>
+                <li><a href="#" class="header__mobile-link">Accessories</a></li>
+                <li><a href="#" class="header__mobile-link">Collections</a></li>
+                <li><a href="#" class="header__mobile-link">About</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ============================================
+         ОСНОВНОЙ КОНТЕНТ
+         ============================================ -->
+    <main class="main">
+
+        <!-- ============================================
+             HERO-БЛОК С ТОВАРОМ
+             ============================================ -->
+        <section class="product" id="product">
+            <div class="product__container">
+
+                <!-- Левая колонка — галерея -->
+                <div class="product__gallery">
+                    <!-- Скрытый блок с radio buttons -->
+                    
+                        <input type="radio" name="gallery" id="img1" class="product__radio" checked>
+                        <input type="radio" name="gallery" id="img2" class="product__radio">
+                        <input type="radio" name="gallery" id="img3" class="product__radio">
+                        <input type="radio" name="gallery" id="img4" class="product__radio">
+                    
+                    
+                    <!-- Главное изображение -->
+                    <div class="product__image-wrapper">
+                        <div class="product__badge">
+                            <i class="fas fa-crown"></i>
+                            Limited Edition
+                        </div>
+                        
+                        <!-- Слайдер -->
+                        <div class="product__slider">
+                            <div class="product__slide product__slide--1">
+                                <img 
+                                    src="images/2_1.jpeg" 
+                                    alt="AeroLux Premium Spinner — Главный вид"
+                                    class="product__image"
+                                    loading="lazy"
+                                >
+                            </div>
+                            <div class="product__slide product__slide--2">
+                                <img 
+                                    src="images/2_2.jpeg" 
+                                    alt="AeroLux Premium Spinner — Боковой вид"
+                                    class="product__image"
+                                    loading="lazy"
+                                >
+                            </div>
+                            <div class="product__slide product__slide--3">
+                                <img 
+                                    src="images/2_3.jpeg" 
+                                    alt="AeroLux Premium Spinner — Открытый"
+                                    class="product__image"
+                                    loading="lazy"
+                                >
+                            </div>
+                            <div class="product__slide product__slide--4">
+                                <img 
+                                    src="images/2_4.jpeg" 
+                                    alt="AeroLux Premium Spinner — Детали"
+                                    class="product__image"
+                                    loading="lazy"
+                                >
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Миниатюры -->
+                    <div class="product__thumbs">
+                        <label for="img1" class="product__thumb product__thumb--1">
+                            <img src="images/2_1.jpeg" alt="Миниатюра 1" class="product__thumb-img" loading="lazy">
+                        </label>
+                        <label for="img2" class="product__thumb product__thumb--2">
+                            <img src="images/2_2.jpeg" alt="Миниатюра 2" class="product__thumb-img" loading="lazy">
+                        </label>
+                        <label for="img3" class="product__thumb product__thumb--3">
+                            <img src="images/2_3.jpeg" alt="Миниатюра 3" class="product__thumb-img" loading="lazy">
+                        </label>
+                        <label for="img4" class="product__thumb product__thumb--4">
+                            <img src="images/2_4.jpeg" alt="Миниатюра 4" class="product__thumb-img" loading="lazy">
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Правая колонка — информация о товаре -->
+                <div class="product__info">
+                    
+                    <!-- Заголовок -->
+                    <div class="product__header">
+                        <h1 class="product__title">AeroLux Premium Spinner</h1>
+                        <p class="product__subtitle">Engineered for the modern traveler</p>
+                    </div>
+
+                    <!-- Рейтинг -->
+                    <div class="product__rating">
+                        <div class="product__stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="product__rating-value">4.9</span>
+                        <a href="#reviews" class="product__reviews-link">128 reviews</a>
+                    </div>
+
+                    <!-- Цена -->
+                    <div class="product__price">
+                        <span class="product__price-current">$595.00</span>
+                        <span class="product__price-old">$750.00</span>
+                        <span class="product__price-badge">-21%</span>
+                    </div>
+
+                    <!-- Описание -->
+                    <p class="product__description">
+                        Lightweight yet incredibly durable suitcase crafted from aircraft-grade aluminum. Silent 360° spinner wheels and TSA-approved lock.
+                    </p>
+
+                    <!-- Выбор цвета -->
+                    <div class="product__option">
+                        <span class="product__option-label">Color: <strong class="product__color-name">Black</strong></span>
+                        <div class="product__colors">
+                            <button class="product__color product__color--active" style="background: #000000;" data-color="Black" aria-label="Чёрный" type="button">
+                                <i class="fas fa-check"></i>
+                            </button>
+                            <button class="product__color" style="background: #1a2a4a;" data-color="Navy" aria-label="Тёмно-синий" type="button"></button>
+                            <button class="product__color" style="background: #4a5d3a;" data-color="Olive" aria-label="Оливковый" type="button"></button>
+                            <button class="product__color product__color--white" style="background: #ffffff;" data-color="White" aria-label="Белый" type="button"></button>
+                        </div>
+                    </div>
+
+                    <!-- Выбор размера -->
+                    <div class="product__option">
+                        <span class="product__option-label">Size</span>
+                        <div class="product__sizes">
+                            <button class="product__size" type="button" data-size="carry-on">
+                                <span class="product__size-name">Carry-On</span>
+                                <span class="product__size-dim">22" × 14" × 9"</span>
+                            </button>
+                            <button class="product__size product__size--active" type="button" data-size="medium">
+                                <span class="product__size-name">Medium</span>
+                                <span class="product__size-dim">26" × 18" × 11"</span>
+                            </button>
+                            <button class="product__size" type="button" data-size="large">
+                                <span class="product__size-name">Large</span>
+                                <span class="product__size-dim">30" × 21" × 13"</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Кнопки действий -->
+                    <div class="product__actions">
+                        <button class="product__btn product__btn--primary" type="button">
+                            <i class="fas fa-shopping-bag"></i>
+                            Add to Cart
+                        </button>
+                        <button class="product__btn--favorite" aria-label="В избранное" type="button">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <!-- Дополнительная информация -->
+                    <div class="product__benefits">
+                        <div class="product__benefit">
+                            <i class="fas fa-truck"></i>
+                            <span>Free Shipping</span>
+                        </div>
+                        <div class="product__benefit">
+                            <i class="fas fa-undo"></i>
+                            <span>30-Day Returns</span>
+                        </div>
+                        <div class="product__benefit">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>10-Year Warranty</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             БЛОК ПРЕИМУЩЕСТВ
+             ============================================ -->
+        <section class="features">
+            <div class="features__container">
+                <h2 class="features__title">Why Choose AeroLux</h2>
+                <div class="features__grid">
+                    <div class="feature">
+                        <div class="feature__icon">
+                            <i class="fas fa-plane"></i>
+                        </div>
+                        <h3 class="feature__title">Aircraft-Grade Aluminum</h3>
+                        <p class="feature__text">Built to withstand the rigors of frequent travel</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h3 class="feature__title">TSA-Approved Lock</h3>
+                        <p class="feature__text">Security that travels with you worldwide</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__icon">
+                            <i class="fas fa-dharmachakra"></i>
+                        </div>
+                        <h3 class="feature__title">Silent 360° Wheels</h3>
+                        <p class="feature__text">Effortless gliding through any terminal</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__icon">
+                            <i class="fas fa-expand-arrows-alt"></i>
+                        </div>
+                        <h3 class="feature__title">Expandable Capacity</h3>
+                        <p class="feature__text">Extra space when you need it most</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3 class="feature__title">10-Year Warranty</h3>
+                        <p class="feature__text">Confidence in every journey you take</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             ТЕХНИЧЕСКИЕ ХАРАКТЕРИСТИКИ
+             ============================================ -->
+        <section class="specs" id="specs">
+            <div class="specs__container">
+                <h2 class="specs__title">Technical Specifications</h2>
+                <div class="specs__grid">
+                    <!-- Таблица характеристик -->
+                    <div class="specs__table-wrapper">
+                        <table class="specs__table">
+                            <thead>
+                                <tr>
+                                    <th>Specification</th>
+                                    <th>Carry-On</th>
+                                    <th>Medium</th>
+                                    <th>Large</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="specs__label"><i class="fas fa-ruler-combined"></i> Dimensions</td>
+                                    <td>22" × 14" × 9"</td>
+                                    <td>26" × 18" × 11"</td>
+                                    <td>30" × 21" × 13"</td>
+                                </tr>
+                                <tr>
+                                    <td class="specs__label"><i class="fas fa-weight-hanging"></i> Weight</td>
+                                    <td>6.2 lbs</td>
+                                    <td>8.4 lbs</td>
+                                    <td>10.8 lbs</td>
+                                </tr>
+                                <tr>
+                                    <td class="specs__label"><i class="fas fa-box-open"></i> Capacity</td>
+                                    <td>38L</td>
+                                    <td>65L</td>
+                                    <td>95L</td>
+                                </tr>
+                                <tr>
+                                    <td class="specs__label"><i class="fas fa-layer-group"></i> Material</td>
+                                    <td colspan="3">Polycarbonate + Aluminum Frame</td>
+                                </tr>
+                                <tr>
+                                    <td class="specs__label"><i class="fas fa-shield-alt"></i> Lock</td>
+                                    <td colspan="3">TSA-Approved Combination Lock</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <!-- Галерея изображений -->
+                    <div class="specs__gallery">
+                        <div class="specs__image-wrap">
+                            <img src="https://picsum.photos/seed/detail-open/400/300" alt="Открытый чемодан" class="specs__image" loading="lazy">
+                            <span class="specs__image-label">Interior View</span>
+                        </div>
+                        <div class="specs__image-wrap">
+                            <img src="https://picsum.photos/seed/detail-airport/400/300" alt="В аэропорту" class="specs__image" loading="lazy">
+                            <span class="specs__image-label">In Transit</span>
+                        </div>
+                        <div class="specs__image-wrap">
+                            <img src="https://picsum.photos/seed/detail-sideview/400/300" alt="Детали" class="specs__image" loading="lazy">
+                            <span class="specs__image-label">Side Profile</span>
+                        </div>
+                        <div class="specs__image-wrap">
+                            <img src="https://picsum.photos/seed/detail-open/400/300" alt="Открытый чемодан" class="specs__image" loading="lazy">
+                            <span class="specs__image-label">Interior View</span>
+                        </div>
+                        <div class="specs__image-wrap">
+                            <img src="https://picsum.photos/seed/detail-airport/400/300" alt="В аэропорту" class="specs__image" loading="lazy">
+                            <span class="specs__image-label">In Transit</span>
+                        </div>
+                        <div class="specs__image-wrap">
+                            <img src="https://picsum.photos/seed/detail-sideview/400/300" alt="Детали" class="specs__image" loading="lazy">
+                            <span class="specs__image-label">Side Profile</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             ОТЗЫВЫ И РЕКОМЕНДАЦИИ
+             ============================================ -->
+        <section class="bottom" id="reviews">
+            <div class="bottom__container">
+                <div class="bottom__grid">
+                    
+                    <!-- Отзывы -->
+                    <div class="reviews">
+                        <h2 class="reviews__title">What Our Customers Say</h2>
+                        <div class="reviews__stats">
+                            <div class="reviews__rating">
+                                <div class="reviews__stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="reviews__rating-value">4.9 out of 5</span>
+                            </div>
+                            <a href="#all-reviews" class="reviews__all-link">View all 128 reviews →</a>
+                        </div>
+                        
+                        <div class="reviews__list">
+                            <article class="review">
+                                <div class="review__header">
+                                    <div class="review__stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="review__verified">
+                                        <i class="fas fa-check-circle"></i>
+                                        Verified Purchase
+                                    </span>
+                                </div>
+                                <blockquote class="review__text">
+                                    "This is hands down the best suitcase I've ever owned. The build quality is exceptional, the wheels are whisper-quiet, and the design is absolutely stunning."
+                                </blockquote>
+                                <div class="review__author">
+                                    <div class="review__avatar">MT</div>
+                                    <div>
+                                        <span class="review__name">Michael T.</span>
+                                        <span class="review__date">November 15, 2024</span>
+                                    </div>
+                                </div>
+                            </article>
+                            
+                            <article class="review">
+                                <div class="review__header">
+                                    <div class="review__stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="review__verified">
+                                        <i class="fas fa-check-circle"></i>
+                                        Verified Purchase
+                                    </span>
+                                </div>
+                                <blockquote class="review__text">
+                                    "Traveling weekly for work, this suitcase has been a game-changer. Durable, lightweight, and looks incredibly professional."
+                                </blockquote>
+                                <div class="review__author">
+                                    <div class="review__avatar">SC</div>
+                                    <div>
+                                        <span class="review__name">Sarah C.</span>
+                                        <span class="review__date">November 8, 2024</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    
+                    <!-- Рекомендации -->
+                    <div class="recommendations">
+                        <h2 class="recommendations__title">You May Also Like</h2>
+                        <div class="recommendations__carousel">
+                            <div class="recommendations__track">
+                                <article class="product-card">
+                                    <div class="product-card__image-wrap">
+                                        <img src="images/1_1.jpeg" alt="AeroLux Carry-On Plus" class="product-card__image" loading="lazy">
+                                        <button class="product-card__favorite" aria-label="В избранное" type="button">
+                                            <i class="far fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <div class="product-card__content">
+                                        <h3 class="product-card__title">AeroLux Carry-On Plus</h3>
+                                        <span class="product-card__price">$445.00</span>
+                                    </div>
+                                </article>
+                                
+                                <article class="product-card">
+                                    <div class="product-card__image-wrap">
+                                        <img src="images/1_2.jpeg" alt="AeroLux Trunk" class="product-card__image" loading="lazy">
+                                        <button class="product-card__favorite" aria-label="В избранное" type="button">
+                                            <i class="far fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <div class="product-card__content">
+                                        <h3 class="product-card__title">AeroLux Trunk</h3>
+                                        <span class="product-card__price">$795.00</span>
+                                    </div>
+                                </article>
+                                
+                                <article class="product-card">
+                                    <div class="product-card__image-wrap">
+                                        <img src="images/1_3.jpeg" alt="AeroLux Hybrid" class="product-card__image" loading="lazy">
+                                        <button class="product-card__favorite" aria-label="В избранное" type="button">
+                                            <i class="far fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <div class="product-card__content">
+                                        <h3 class="product-card__title">AeroLux Hybrid</h3>
+                                        <span class="product-card__price">$525.00</span>
+                                    </div>
+                                </article>
+                                
+                                <article class="product-card">
+                                    <div class="product-card__image-wrap">
+                                        <img src="images/1_4.jpeg" alt="AeroLux Garment Case" class="product-card__image" loading="lazy">
+                                        <button class="product-card__favorite" aria-label="В избранное" type="button">
+                                            <i class="far fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <div class="product-card__content">
+                                        <h3 class="product-card__title">AeroLux Garment Case</h3>
+                                        <span class="product-card__price">$375.00</span>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================
+         ПОДВАЛ
+         ============================================ -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__grid">
+                <div class="footer__section">
+                    <h3 class="footer__title">Contact</h3>
+                    <ul class="footer__list">
+                        <li><a href="mailto:hello@aeroluxe.com" class="footer__link">hello@aeroluxe.com</a></li>
+                        <li><a href="tel:+18005551234" class="footer__link">+1 (800) 555-1234</a></li>
+                        <li><a href="#" class="footer__link">Live Chat</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h3 class="footer__title">Follow Us</h3>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer__section">
+                    <h3 class="footer__title">Quick Links</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Shipping & Returns</a></li>
+                        <li><a href="#" class="footer__link">Size Guide</a></li>
+                        <li><a href="#" class="footer__link">Care Instructions</a></li>
+                        <li><a href="#" class="footer__link">Warranty</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2024 AEROLUXE. All rights reserved.</p>
+                <div class="footer__legal">
+                    <a href="#" class="footer__legal-link">Privacy Policy</a>
+                    <span class="footer__separator">•</span>
+                    <a href="#" class="footer__legal-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
